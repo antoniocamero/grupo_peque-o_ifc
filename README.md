@@ -1,1 +1,1 @@
-# grupo_pequeno_ifc
+# lectio
