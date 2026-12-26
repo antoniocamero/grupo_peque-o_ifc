@@ -1,1 +1,1 @@
-# grupo_peque-o_ifc
+# grupo_pequeno_ifc
